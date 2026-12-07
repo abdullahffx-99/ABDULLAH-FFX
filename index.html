@@ -3,49 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AXR H4X MOD PRO V2 - Download</title>
+  <title>AXR H4X MOD PRO V2 - Exclusive Download</title>
   <style>
     :root {
-      --bg-dark: #090616;
-      --card-bg: #130d2e;
-      --neon-pink: #ff2a85;
-      --neon-cyan: #00f3ff;
+      --bg-dark: #0a0104;
+      --card-bg: rgba(24, 4, 10, 0.85);
+      --neon-red: #ff003c;
+      --crimson-glow: #ff2a55;
       --text-main: #ffffff;
-      --text-muted: #b0a8d1;
+      --text-muted: #d9b8c0;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
     }
 
     body {
-      background: radial-gradient(circle at top, #1b1145 0%, var(--bg-dark) 75%);
+      background: radial-gradient(circle at top, #360410 0%, var(--bg-dark) 80%);
       color: var(--text-main);
       min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
       padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .card-outer {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      border-radius: 24px;
+      padding: 3px;
+      overflow: hidden;
+      box-shadow: 0 0 35px rgba(255, 0, 60, 0.45);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .card-outer::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(transparent, transparent, transparent, var(--neon-red), #ff6a00, var(--neon-red));
+      animation: rotateBorder 4s linear infinite;
+      z-index: 0;
     }
 
     .container {
+      position: relative;
+      z-index: 1;
       width: 100%;
-      max-width: 480px;
       background: var(--card-bg);
-      border-radius: 20px;
+      border-radius: 21px;
       overflow: hidden;
-      border: 1.5px solid rgba(255, 42, 133, 0.4);
-      box-shadow: 0 0 25px rgba(255, 42, 133, 0.25), 0 0 50px rgba(0, 243, 255, 0.1);
+      backdrop-filter: blur(12px);
     }
 
     .banner-wrapper {
       position: relative;
       width: 100%;
-      background: #1a123d;
-      border-bottom: 2px solid var(--neon-pink);
+      background: #140206;
+      border-bottom: 2px solid var(--neon-red);
+      overflow: hidden;
     }
 
     .banner-wrapper img {
@@ -53,56 +78,65 @@
       height: auto;
       display: block;
       object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .banner-wrapper:hover img {
+      transform: scale(1.04);
     }
 
     .badge {
       position: absolute;
-      top: 12px;
-      right: 12px;
-      background: linear-gradient(90deg, var(--neon-pink), #b8145a);
+      top: 14px;
+      right: 14px;
+      background: linear-gradient(135deg, var(--neon-red), #8a001e);
       color: #fff;
       font-size: 11px;
-      font-weight: 800;
-      padding: 5px 12px;
-      border-radius: 20px;
-      letter-spacing: 0.8px;
-      box-shadow: 0 0 12px rgba(255, 42, 133, 0.8);
+      font-weight: 900;
+      padding: 6px 14px;
+      border-radius: 50px;
+      letter-spacing: 1px;
+      box-shadow: 0 0 15px var(--neon-red);
+      text-transform: uppercase;
+      animation: badgeBlink 2s infinite alternate;
     }
 
     .content {
-      padding: 24px 20px;
+      padding: 28px 22px;
       text-align: center;
     }
 
     .title {
-      font-size: 24px;
-      font-weight: 800;
-      color: var(--neon-cyan);
-      text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
-      margin-bottom: 6px;
+      font-size: 26px;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 0 12px var(--neon-red), 0 0 25px var(--crimson-glow);
+      margin-bottom: 8px;
+      letter-spacing: 0.6px;
     }
 
     .subtitle {
-      font-size: 13px;
+      font-size: 13.5px;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 24px;
+      line-height: 1.5;
     }
 
     .info-box {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(0, 243, 255, 0.2);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 22px;
+      background: rgba(255, 0, 60, 0.06);
+      border: 1px solid rgba(255, 0, 60, 0.3);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 26px;
       text-align: left;
     }
 
     .info-row {
       display: flex;
       justify-content: space-between;
-      padding: 6px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-      font-size: 13.5px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 14px;
     }
 
     .info-row:last-child {
@@ -114,74 +148,118 @@
     }
 
     .info-value {
-      color: #fff;
-      font-weight: 600;
+      color: #ff4d73;
+      font-weight: 700;
     }
 
     .download-btn {
+      position: relative;
       display: block;
       width: 100%;
-      padding: 16px 20px;
-      margin-top: 10px;
-      background: linear-gradient(90deg, #ff2a85, #ff0055);
+      padding: 18px 20px;
+      background: linear-gradient(90deg, #d90032, #ff003c, #b30029);
+      background-size: 200% auto;
       color: #ffffff;
       text-decoration: none;
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 800;
-      border-radius: 12px;
-      box-shadow: 0 4px 20px rgba(255, 42, 133, 0.6);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border-radius: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      overflow: hidden;
+      animation: pulseRed 2s infinite;
+      transition: all 0.3s ease;
+    }
+
+    .download-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      transform: skewX(-25deg);
+      animation: shineSweep 3s infinite;
     }
 
     .download-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 25px rgba(255, 42, 133, 0.85);
+      background-position: right center;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 0 35px rgba(255, 0, 60, 0.95);
     }
 
     .note {
-      margin-top: 16px;
+      margin-top: 20px;
       font-size: 12px;
       color: var(--text-muted);
+      opacity: 0.85;
+    }
+
+    @keyframes rotateBorder {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes pulseRed {
+      0% { box-shadow: 0 0 0 0 rgba(255, 0, 60, 0.75); }
+      70% { box-shadow: 0 0 0 16px rgba(255, 0, 60, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 0, 60, 0); }
+    }
+
+    @keyframes shineSweep {
+      0% { left: -100%; }
+      40% { left: 150%; }
+      100% { left: 150%; }
+    }
+
+    @keyframes badgeBlink {
+      0% { opacity: 0.85; transform: scale(0.98); }
+      100% { opacity: 1; transform: scale(1.04); }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <div class="banner-wrapper">
-      <img src="banner.jpg" alt="AXR H4X MOD PRO V2 Banner" />
-      <span class="badge">ACTIVE</span>
-    </div>
-
-    <div class="content">
-      <div class="title">AXR H4X MOD PRO V2</div>
-      <div class="subtitle">প্রিমিয়াম গেমিং টুলস এবং স্মুথ পারফরম্যান্সের জন্য বিশেষভাবে ডিজাইন করা।</div>
-
-      <div class="info-box">
-        <div class="info-row">
-          <span class="info-label">অ্যাপের নাম</span>
-          <span class="info-value">AXR H4X MOD PRO V2.apk</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">ভার্সন</span>
-          <span class="info-value">V2 (Latest)</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">প্ল্যাটফর্ম</span>
-          <span class="info-value">Android</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">স্ট্যাটাস</span>
-          <span class="info-value" style="color: #00ff88;">Working</span>
-        </div>
+  <div class="card-outer">
+    <div class="container">
+      <div class="banner-wrapper">
+        <img src="banner.jpg" alt="AXR H4X MOD PRO V2 Banner" />
+        <span class="badge">V2 Pro</span>
       </div>
 
-      <!-- ডাউনলোড বাটন -->
-      <a class="download-btn" href="https://drive.google.com/uc?export=download&id=19VziyrWfwbNrV7y0XWDI2bl_XPc0cHVJ" target="_blank" rel="noopener noreferrer">
-        ⬇️ Download APK Now
-      </a>
+      <div class="content">
+        <div class="title">AXR H4X MOD PRO V2</div>
+        <div class="subtitle">গেমিং অভিজ্ঞতা উন্নত করতে সম্পূর্ণ নতুন ডিজাইনে তৈরি প্রিমিয়াম টুল।</div>
 
-      <p class="note">নতুন আপডেট ও পাসওয়ার্ডের জন্য আমাদের সাথেই থাকুন।</p>
+        <div class="info-box">
+          <div class="info-row">
+            <span class="info-label">ফাইলের নাম</span>
+            <span class="info-value">GK AXR BODY HEADSHOT.apk</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">স্ট্যাটাস</span>
+            <span class="info-value" style="color: #00ff88;">🟢 Working</span>
+          </div>
+        </div>
+
+        <a class="download-btn" href="https://drive.google.com/uc?export=download&id=1W_8rfJXhCKW0d9C56bSr24OSoxVyIWjm" target="_blank" rel="noopener noreferrer">
+          ⬇️ Download APK Now
+        </a>
+
+        <p class="note">নিরাপদে ফাইলটি ডাউনলোড করতে ডাউনলোড বাটনে ক্লিক করুন।</p>
+      </div>
     </div>
   </div>
 
