@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>প্যানেল আপডেট নোটিশ</title>
+  <title>Direct Download - FFX</title>
   <style>
     * {
       box-sizing: border-box;
@@ -86,7 +86,7 @@
       border-radius: 25px;
       overflow: hidden;
       backdrop-filter: blur(16px);
-      padding: 30px 22px;
+      padding: 28px 22px;
       text-align: center;
     }
 
@@ -94,7 +94,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .round-logo {
@@ -125,28 +125,64 @@
       text-transform: uppercase;
     }
 
-    .notice-box {
-      background: rgba(255, 0, 127, 0.14);
-      border: 2px solid rgba(255, 102, 178, 0.65);
-      border-radius: 20px;
-      padding: 26px 18px;
-      box-shadow: inset 0 0 25px rgba(255, 0, 127, 0.25);
-    }
-
-    .notice-title {
-      font-size: 22px;
+    .title {
+      font-size: 25px;
       font-weight: 900;
-      color: #ff80bf;
-      text-shadow: 0 0 14px rgba(255, 0, 127, 0.85);
-      margin-bottom: 14px;
+      color: #ffffff;
+      text-shadow: 0 0 12px #ff007f, 0 0 28px #ff66b2;
+      margin-bottom: 8px;
+      letter-spacing: 0.6px;
     }
 
-    .notice-text {
-      font-size: 18px;
-      font-weight: 800;
-      line-height: 1.65;
+    .subtitle {
+      font-size: 14px;
+      color: #ffd1e8;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .download-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 19px 20px;
+      background: linear-gradient(90deg, #ff007f, #ff4da6, #ff007f);
+      background-size: 200% auto;
       color: #ffffff;
-      text-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+      text-decoration: none;
+      text-align: center;
+      font-size: 19px;
+      font-weight: 900;
+      border-radius: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      overflow: hidden;
+      border: 2px solid #ffb3d9;
+      animation: pinkPulse 1.6s infinite, btnGradient 3s linear infinite;
+      transition: transform 0.25s ease;
+    }
+
+    .download-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+      transform: skewX(-25deg);
+      animation: shineSweep 2.2s infinite;
+    }
+
+    .download-btn:hover {
+      transform: scale(1.04);
+      box-shadow: 0 0 40px #ff007f, 0 0 20px #ffffff;
+    }
+
+    .note {
+      margin-top: 18px;
+      font-size: 12.5px;
+      color: #ffd6eb;
     }
 
     @keyframes pinkFlow {
@@ -174,6 +210,23 @@
       0% { transform: rotate(0deg); }
       100% { transform: rotate(360deg); }
     }
+
+    @keyframes pinkPulse {
+      0% { box-shadow: 0 0 0 0 rgba(255, 0, 127, 0.9); }
+      70% { box-shadow: 0 0 0 20px rgba(255, 0, 127, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 0, 127, 0); }
+    }
+
+    @keyframes btnGradient {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    @keyframes shineSweep {
+      0% { left: -100%; }
+      45% { left: 150%; }
+      100% { left: 150%; }
+    }
   </style>
 </head>
 <body>
@@ -185,15 +238,17 @@
     <div class="container">
       <div class="top-header">
         <div class="round-logo">FFX</div>
-        <span class="badge">⚠️ আপডেট নোটিশ</span>
+        <span class="badge">⚡ MEGA DIRECT</span>
       </div>
 
-      <div class="notice-box">
-        <div class="notice-title">📢 গুরুত্বপূর্ণ আপডেট</div>
-        <p class="notice-text">
-          প্যানেল এখন সবগুলো আপডেট হয়ে গেছে, এখন আর কোনো প্যানেল নাই—এখন কোনো ধরনের কোনো প্যানেল নাই।
-        </p>
-      </div>
+      <div class="title">EXCLUSIVE FILE DOWNLOAD</div>
+      <div class="subtitle">নিচের বাটনে ক্লিক করে সরাসরি MEGA থেকে ফাইলটি ডাউনলোড করুন।</div>
+
+      <a class="download-btn" href="https://mega.nz/file/5dh0iChR#VtcRoX9tGT3uGBSrLPOQzyYMaFTe4XfKVbYwS1l751o" target="_blank" rel="noopener noreferrer">
+        ⬇️ Download File Now
+      </a>
+
+      <p class="note">বাটনে চাপ দিলে নতুন ট্যাবে ফাইল ডাউনলোড পেজ খুলে যাবে।</p>
     </div>
   </div>
 
