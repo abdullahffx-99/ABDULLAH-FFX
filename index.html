@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KYROX CRACKED - Exclusive Download</title>
+  <title>প্যানেল আপডেট নোটিশ</title>
   <style>
     * {
       box-sizing: border-box;
@@ -12,7 +12,6 @@
       font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
     }
 
-    /* ফুল স্ক্রিন অ্যানিমেটেড গোলাপি ব্যাকগ্রাউন্ড */
     body {
       min-height: 100vh;
       width: 100vw;
@@ -28,7 +27,6 @@
       position: relative;
     }
 
-    /* কোণার দিকে ভাসমান গোলাকার ডিজাইন (Floating Corner Orbs) */
     .corner-orb-1 {
       position: fixed;
       top: -60px;
@@ -50,14 +48,13 @@
       width: 260px;
       height: 260px;
       border-radius: 50%;
-      background: radial-gradient(circle, #00d2ff, #ff007f, transparent 70%);
+      background: radial-gradient(circle, #ff66b2, #ff007f, transparent 70%);
       filter: blur(25px);
       animation: pulseOrb 5s ease-in-out infinite alternate-reverse;
       pointer-events: none;
       z-index: 0;
     }
 
-    /* মূল কন্টেইনার (বর্ডার ঘোরার অ্যানিমেশনসহ) */
     .glow-box {
       position: relative;
       z-index: 1;
@@ -85,19 +82,19 @@
     .container {
       position: relative;
       z-index: 1;
-      background: rgba(28, 3, 17, 0.9);
+      background: rgba(28, 3, 17, 0.92);
       border-radius: 25px;
       overflow: hidden;
       backdrop-filter: blur(16px);
-      padding: 28px 22px;
+      padding: 30px 22px;
+      text-align: center;
     }
 
-    /* কোণার লোগো ব্যাজ */
     .top-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
     .round-logo {
@@ -128,171 +125,30 @@
       text-transform: uppercase;
     }
 
-    .banner-wrapper {
-      position: relative;
-      width: 100%;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 2px solid #ff3399;
-      margin-bottom: 22px;
-      box-shadow: 0 0 25px rgba(255, 0, 127, 0.4);
-    }
-
-    .banner-wrapper img {
-      width: 100%;
-      height: auto;
-      display: block;
-      object-fit: cover;
-    }
-
-    .title {
-      text-align: center;
-      font-size: 26px;
-      font-weight: 900;
-      color: #ffffff;
-      text-shadow: 0 0 12px #ff007f, 0 0 28px #ff66b2;
-      margin-bottom: 6px;
-      letter-spacing: 0.8px;
-    }
-
-    .subtitle {
-      text-align: center;
-      font-size: 13.5px;
-      color: #ffd1e8;
-      margin-bottom: 22px;
-      line-height: 1.5;
-    }
-
-    /* সিরিয়াল বাই সিরিয়াল ইনফরমেশন বক্স */
-    .serial-box {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 22px;
-    }
-
-    .step-card {
+    .notice-box {
       background: rgba(255, 0, 127, 0.14);
-      border: 1px solid rgba(255, 102, 178, 0.45);
-      border-radius: 14px;
-      padding: 12px 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 14px;
+      border: 2px solid rgba(255, 102, 178, 0.65);
+      border-radius: 20px;
+      padding: 26px 18px;
+      box-shadow: inset 0 0 25px rgba(255, 0, 127, 0.25);
     }
 
-    .step-label {
-      color: #ffd1e8;
-      font-weight: 600;
-    }
-
-    .step-value {
-      color: #ff80bf;
-      font-weight: 800;
-    }
-
-    /* নীল রঙের এক-ক্লিক পাসওয়ার্ড বক্স */
-    .password-section {
-      background: rgba(0, 140, 255, 0.15);
-      border: 2px solid #00bfff;
-      border-radius: 16px;
-      padding: 16px;
-      margin-bottom: 24px;
-      text-align: center;
-      cursor: pointer;
-      transition: all 0.25s ease;
-      box-shadow: 0 0 20px rgba(0, 191, 255, 0.35);
-      position: relative;
-    }
-
-    .password-section:hover {
-      background: rgba(0, 140, 255, 0.25);
-      transform: scale(1.02);
-      box-shadow: 0 0 28px rgba(0, 191, 255, 0.65);
-    }
-
-    .password-section:active {
-      transform: scale(0.98);
-    }
-
-    .pass-title {
-      font-size: 12px;
-      color: #80e5ff;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 6px;
-      font-weight: 700;
-    }
-
-    .pass-code {
+    .notice-title {
       font-size: 22px;
       font-weight: 900;
-      color: #00d2ff;
-      text-shadow: 0 0 12px rgba(0, 210, 255, 0.8);
-      letter-spacing: 1.5px;
-      user-select: all;
+      color: #ff80bf;
+      text-shadow: 0 0 14px rgba(255, 0, 127, 0.85);
+      margin-bottom: 14px;
     }
 
-    .copy-hint {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 12px;
-      background: #0099ff;
+    .notice-text {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.65;
       color: #ffffff;
-      padding: 4px 12px;
-      border-radius: 50px;
-      font-weight: 700;
-      transition: background 0.3s ease;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
     }
 
-    /* গোলাপি ঝলমলে ডাউনলোড বাটন */
-    .download-btn {
-      position: relative;
-      display: block;
-      width: 100%;
-      padding: 19px 20px;
-      background: linear-gradient(90deg, #ff007f, #ff4da6, #ff007f);
-      background-size: 200% auto;
-      color: #ffffff;
-      text-decoration: none;
-      text-align: center;
-      font-size: 19px;
-      font-weight: 900;
-      border-radius: 16px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      overflow: hidden;
-      border: 2px solid #ffb3d9;
-      animation: pinkPulse 1.6s infinite, btnGradient 3s linear infinite;
-      transition: transform 0.25s ease;
-    }
-
-    .download-btn::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 60%;
-      height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
-      transform: skewX(-25deg);
-      animation: shineSweep 2.2s infinite;
-    }
-
-    .download-btn:hover {
-      transform: scale(1.04);
-      box-shadow: 0 0 40px #ff007f, 0 0 20px #ffffff;
-    }
-
-    .note {
-      margin-top: 18px;
-      text-align: center;
-      font-size: 12.5px;
-      color: #ffd6eb;
-    }
-
-    /* অ্যানিমেশনসমূহ */
     @keyframes pinkFlow {
       0% { background-position: 0% 50%; }
       50% { background-position: 100% 50%; }
@@ -318,104 +174,28 @@
       0% { transform: rotate(0deg); }
       100% { transform: rotate(360deg); }
     }
-
-    @keyframes pinkPulse {
-      0% { box-shadow: 0 0 0 0 rgba(255, 0, 127, 0.9); }
-      70% { box-shadow: 0 0 0 20px rgba(255, 0, 127, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(255, 0, 127, 0); }
-    }
-
-    @keyframes btnGradient {
-      0% { background-position: 0% center; }
-      100% { background-position: 200% center; }
-    }
-
-    @keyframes shineSweep {
-      0% { left: -100%; }
-      45% { left: 150%; }
-      100% { left: 150%; }
-    }
   </style>
 </head>
 <body>
 
-  <!-- কোণার ভাসমান গোলাকার ডিজাইন -->
   <div class="corner-orb-1"></div>
   <div class="corner-orb-2"></div>
 
   <div class="glow-box">
     <div class="container">
-      
-      <!-- উপরের কোণার লোগো ও ব্যাজ -->
       <div class="top-header">
         <div class="round-logo">FFX</div>
-        <span class="badge">⚡ VIP DIRECT LINK</span>
+        <span class="badge">⚠️ আপডেট নোটিশ</span>
       </div>
 
-      <!-- ব্যানার ইমেজ -->
-      <div class="banner-wrapper">
-        <img src="banner.jpg" alt="KYROX CRACKED Banner" />
+      <div class="notice-box">
+        <div class="notice-title">📢 গুরুত্বপূর্ণ আপডেট</div>
+        <p class="notice-text">
+          প্যানেল এখন সবগুলো আপডেট হয়ে গেছে, এখন আর কোনো প্যানেল নাই—এখন কোনো ধরনের কোনো প্যানেল নাই।
+        </p>
       </div>
-
-      <div class="title">KYROX CRACKED VIP</div>
-      <div class="subtitle">নিচ থেকে পাসওয়ার্ডটি কপি করে সরাসরি ফাইলটি ডাউনলোড করুন।</div>
-
-      <!-- সিরিয়াল বাই সিরিয়াল তথ্য -->
-      <div class="serial-box">
-        <div class="step-card">
-          <span class="step-label">১. ফাইলের স্ট্যাটাস</span>
-          <span class="step-value" style="color: #00ff88;">🟢 ১০০% কার্যকরী</span>
-        </div>
-        <div class="step-card">
-          <span class="step-label">২. সার্ভার</span>
-          <span class="step-value">MEGA হাই-স্পিড</span>
-        </div>
-      </div>
-
-      <!-- এক ক্লিকে নীল রঙের পাসওয়ার্ড কপি করার বক্স -->
-      <div class="password-section" onclick="copyPassword()">
-        <div class="pass-title">🔐 ফাইল পাসওয়ার্ড (কপি করতে ক্লিক করুন)</div>
-        <div class="pass-code" id="passText">KYROX-CRACKED</div>
-        <span class="copy-hint" id="copyStatus">📋 এক ক্লিকে কপি করুন</span>
-      </div>
-
-      <!-- গোলাপি ডাউনলোড বাটন -->
-      <a class="download-btn" href="https://mega.nz/file/wVJQFAKD#56RBLpuiHvUQjG4NHK8hFqtpcjenqb-G8asldcm5nfA" target="_blank" rel="noopener noreferrer">
-        ⬇️ Download File Now
-      </a>
-
-      <p class="note">পাসওয়ার্ড বক্সে একবার ট্যাপ করলেই পুরো পাসওয়ার্ডটি কপি হয়ে যাবে।</p>
     </div>
   </div>
-
-  <!-- এক ক্লিকে কপি হওয়ার জাভাস্ক্রিপ্ট -->
-  <script>
-    function copyPassword() {
-      const password = document.getElementById("passText").innerText;
-      const statusBadge = document.getElementById("copyStatus");
-
-      navigator.clipboard.writeText(password).then(() => {
-        statusBadge.innerText = "✅ পাসওয়ার্ড কপি হয়েছে!";
-        statusBadge.style.background = "#00cc66";
-
-        setTimeout(() => {
-          statusBadge.innerText = "📋 এক ক্লিকে কপি করুন";
-          statusBadge.style.background = "#0099ff";
-        }, 2500);
-      }).catch(() => {
-        // ব্যাকআপ কপি মেথড
-        const tempInput = document.createElement("input");
-        tempInput.value = password;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand("copy");
-        document.body.removeChild(tempInput);
-
-        statusBadge.innerText = "✅ পাসওয়ার্ড কপি হয়েছে!";
-        statusBadge.style.background = "#00cc66";
-      });
-    }
-  </script>
 
 </body>
 </html>
